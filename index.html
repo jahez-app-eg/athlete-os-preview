@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ATHLETE OS | الكابتن راشد سعيد</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;500;700;900&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#03060f;--navy:#0a1330;--cy:#22e6ff;--bl:#2f6bff;--tx:#e8f1ff;--mut:#8da2c8;--glass:rgba(14,26,58,.55);--bd:rgba(80,170,255,.28)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:'Cairo',system-ui,sans-serif;overflow-x:hidden;line-height:1.7}
+body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:
+ radial-gradient(600px circle at var(--mx,50%) var(--my,30%),rgba(34,230,255,.13),transparent 60%),
+ linear-gradient(rgba(60,130,255,.06) 1px,transparent 1px) 0 0/56px 56px,
+ linear-gradient(90deg,rgba(60,130,255,.06) 1px,transparent 1px) 0 0/56px 56px}
+#fx{position:fixed;inset:0;z-index:0;pointer-events:none}
+main,nav,footer{position:relative;z-index:2}
+.mono{font-family:'Space Grotesk',monospace;letter-spacing:.08em;direction:ltr;unicode-bidi:isolate}
+a{color:inherit;text-decoration:none}
+nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);width:min(1080px,94vw);z-index:50;display:flex;align-items:center;justify-content:space-between;padding:10px 20px;background:var(--glass);backdrop-filter:blur(16px);border:1px solid var(--bd);border-radius:999px}
+nav .logo{font-weight:900;color:var(--cy);text-shadow:0 0 14px var(--cy)}
+nav .links{display:flex;gap:22px;font-size:14px;color:var(--mut)}
+nav .links a:hover{color:var(--cy)}
+.btn{position:relative;display:inline-flex;align-items:center;gap:10px;padding:15px 32px;border-radius:14px;font-weight:700;font-size:17px;color:#021018;background:linear-gradient(135deg,var(--cy),var(--bl));box-shadow:0 0 32px rgba(34,230,255,.45),inset 0 0 0 1px rgba(255,255,255,.4);border:0;cursor:pointer;will-change:transform;font-family:inherit}
+.btn.ghost{background:var(--glass);color:var(--tx);box-shadow:none;border:1px solid var(--bd)}
+.sm{padding:9px 20px;font-size:14px}
+section{padding:110px 6vw;max-width:1240px;margin:auto}
+.tag{display:inline-block;font-size:12px;color:var(--cy);border:1px solid var(--bd);padding:3px 14px;border-radius:99px;margin-bottom:14px;background:rgba(34,230,255,.06)}
+h2{font-size:clamp(28px,4.4vw,52px);font-weight:900;line-height:1.25;margin-bottom:14px}
+h2 em{font-style:normal;background:linear-gradient(90deg,var(--cy),var(--bl));-webkit-background-clip:text;color:transparent}
+.sub{color:var(--mut);max-width:620px;margin-bottom:44px}
+.glass{background:var(--glass);backdrop-filter:blur(14px);border:1px solid var(--bd);border-radius:22px;position:relative;overflow:hidden}
+.glass:after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(280px circle at var(--gx,50%) var(--gy,0%),rgba(34,230,255,.16),transparent 60%)}
+/* hero */
+.hero{min-height:100vh;display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;padding-top:120px}
+.hero h1{font-size:clamp(34px,4.9vw,70px);font-weight:900;line-height:1.15;margin:14px 0 18px}
+.hero h1 span{display:block;background:linear-gradient(90deg,var(--cy),#7aa6ff 60%,var(--bl));-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 0 22px rgba(34,230,255,.35))}
+.hero p{color:var(--mut);font-size:19px;max-width:520px;margin-bottom:30px}
+.stage{position:relative;height:min(78vh,680px);perspective:1100px}
+.coach{position:absolute;right:4%;top:0;width:58%;height:100%;border-radius:26px;overflow:hidden;border:1px solid var(--cy);box-shadow:0 0 60px rgba(34,230,255,.35),0 30px 80px rgba(0,0,0,.7);transform-style:preserve-3d}
+.coach img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;filter:saturate(1.05) contrast(1.05)}
+.coach:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(3,6,15,.85)),linear-gradient(120deg,rgba(47,107,255,.25),transparent 45%)}
+.scan{position:absolute;left:0;right:0;height:3px;background:var(--cy);box-shadow:0 0 22px var(--cy);z-index:3;animation:scan 4.5s linear infinite}
+@keyframes scan{0%{top:0}100%{top:100%}}
+.hud{position:absolute;left:0;top:8%;width:52%;padding:18px;z-index:4;transform:translateZ(60px)}
+.hud h4{font-size:12px;color:var(--cy);margin-bottom:10px}
+.row{display:flex;justify-content:space-between;font-size:13px;color:var(--mut);margin:8px 0 4px}
+.bar{height:7px;border-radius:9px;background:rgba(255,255,255,.08);overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:9px;background:linear-gradient(90deg,var(--bl),var(--cy));box-shadow:0 0 12px var(--cy)}
+.hud2{position:absolute;left:8%;bottom:6%;padding:16px 20px;z-index:4}
+.hud2 b{font-size:34px;color:var(--cy);display:block;line-height:1}
+.ring{position:absolute;left:-4%;top:30%;width:230px;height:230px;border-radius:50%;border:1px dashed var(--bd);animation:spin 26s linear infinite;z-index:1}
+.ring:before{content:"";position:absolute;inset:26px;border-radius:50%;border:1px solid rgba(34,230,255,.4);box-shadow:0 0 30px rgba(34,230,255,.2)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.float{position:absolute;z-index:5;width:54px;height:54px;border:1px solid var(--cy);border-radius:12px;background:rgba(34,230,255,.08);box-shadow:0 0 24px rgba(34,230,255,.4);animation:fl 6s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-18px) rotateX(40deg) rotateY(40deg)}}
+/* intro */
+.intro{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:center}
+.portrait{aspect-ratio:3/4;border-radius:26px;perspective:900px}
+.portrait .in{height:100%;border-radius:26px;overflow:hidden;border:1px solid var(--bd);transform-style:preserve-3d;transition:transform .15s;box-shadow:0 0 50px rgba(47,107,255,.35)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.facts div{padding:18px;text-align:center}
+.facts b{font-size:30px;color:var(--cy);display:block}
+/* goals */
+.goals{display:flex;gap:14px;margin-bottom:24px;flex-wrap:wrap}
+.goal{padding:14px 26px;border-radius:16px;cursor:pointer;border:1px solid var(--bd);background:var(--glass);color:var(--tx);font:700 17px Cairo;transition:.3s}
+.goal.on{background:linear-gradient(135deg,rgba(34,230,255,.25),rgba(47,107,255,.35));border-color:var(--cy);box-shadow:0 0 30px rgba(34,230,255,.35)}
+#goalOut{padding:34px;display:grid;grid-template-columns:1.2fr 1fr;gap:30px}
+#goalOut h3{font-size:28px;margin-bottom:8px}
+#goalOut ul{list-style:none;margin-top:12px}
+#goalOut li{padding:7px 0;border-bottom:1px solid rgba(255,255,255,.06);color:var(--mut)}
+#goalOut li:before{content:"▸ ";color:var(--cy)}
+/* dashboard */
+.dash{display:grid;grid-template-columns:2fr 1fr;gap:18px}
+.dash .glass{padding:26px}
+.chart{height:200px;width:100%}
+.kpis{display:grid;gap:14px}
+.kpi b{font-size:38px;color:var(--cy);display:block;line-height:1.1}
+.bars{margin-top:16px}
+.note{font-size:12px;color:var(--mut);margin-top:12px}
+/* programs */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;perspective:1000px}
+.card{padding:32px 26px;transition:transform .2s,box-shadow .3s,border-color .3s;transform-style:preserve-3d}
+.card:hover{border-color:var(--cy);box-shadow:0 0 44px rgba(34,230,255,.35),0 24px 60px rgba(0,0,0,.6)}
+.card h3{font-size:24px;margin:10px 0}
+.card li{list-style:none;color:var(--mut);padding:5px 0}
+.card li:before{content:"✓ ";color:var(--cy)}
+.card .ph{font-size:13px;color:var(--cy);margin-top:16px;display:block}
+/* slider */
+.cmp{position:relative;max-width:520px;margin:auto;aspect-ratio:3/4;border-radius:24px;overflow:hidden;border:1px solid var(--cy);box-shadow:0 0 50px rgba(34,230,255,.25);user-select:none;touch-action:none}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.cmp .a{clip-path:inset(0 50% 0 0);filter:grayscale(1) brightness(.7) contrast(1.1)}
+.cmp .h{position:absolute;top:0;bottom:0;left:50%;width:3px;background:var(--cy);box-shadow:0 0 20px var(--cy);z-index:5}
+.cmp .h:after{content:"⇆";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:#031018;border:2px solid var(--cy);display:grid;place-items:center;color:var(--cy)}
+.cmp .l{position:absolute;bottom:14px;z-index:6;padding:4px 14px;border-radius:99px;background:rgba(3,6,15,.75);font-size:13px;border:1px solid var(--bd)}
+/* certs */
+.certs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cert{padding:26px 18px;text-align:center}
+.cert .ic{font-size:34px;margin-bottom:8px;filter:drop-shadow(0 0 12px var(--cy))}
+.cert small{color:var(--mut)}
+/* location */
+.loc{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:stretch}
+.map{min-height:300px;padding:0;background:radial-gradient(circle at 50% 50%,rgba(34,230,255,.15),transparent 50%)}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;left:50%;top:50%;width:18px;height:18px;margin:-9px;border-radius:50%;background:var(--cy);box-shadow:0 0 0 0 var(--cy);animation:pulse 2s infinite;z-index:3}
+@keyframes pulse{to{box-shadow:0 0 0 38px rgba(34,230,255,0)}}
+.loc .glass:not(.map){padding:34px}
+/* cta */
+.cta{text-align:center;padding:50px 20px}
+.soc{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+footer{text-align:center;color:var(--mut);padding:40px;font-size:13px;border-top:1px solid var(--bd)}
+.rv{opacity:0;transform:translateY(40px)}
+@media(max-width:860px){
+ nav .links{display:none}
+ .hero,.intro,#goalOut,.dash,.loc{grid-template-columns:1fr}
+ .cards,.certs{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr}
+ .stage{height:520px}.coach{width:72%}.hud{width:60%;top:4%}
+ section{padding:80px 5vw}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<canvas id="fx"></canvas>
+<nav>
+ <a class="logo mono" href="#top">ATHLETE OS</a>
+ <div class="links"><a href="#coach">الكوتش</a><a href="#goal">هدفك</a><a href="#dash">لوحة التقدم</a><a href="#programs">البرامج</a><a href="#gym">الجيم</a></div>
+ <a class="btn sm mag" href="#contact">تواصل</a>
+</nav>
+<main id="top">
+<section class="hero">
+ <div>
+  <span class="tag mono">ATHLETE OS · v1.0 · ONLINE</span>
+  <h1><span>تدريب احترافي.</span>نتائج حقيقية.</h1>
+  <p>حوّل أهدافك إلى خطة تدريب واضحة مع كوتش راشد سعيد.</p>
+  <a class="btn mag" href="#goal" id="ctaMain">ابدأ تقييم مستواك ←</a>
+  <a class="btn ghost mag" style="margin-inline-start:12px" href="#programs">شوف البرامج</a>
+ </div>
+ <div class="stage" id="stage">
+  <div class="ring"></div>
+  <div class="coach" id="coachCard"><div class="scan"></div><img src="img/p1.jpg" alt="الكابتن راشد سعيد"></div>
+  <div class="glass hud"><h4 class="mono">SYSTEM / ATHLETE.PROFILE</h4>
+   <div class="row"><span>القوة</span><span class="mono">92%</span></div><div class="bar"><i data-w="92"></i></div>
+   <div class="row"><span>التحمل</span><span class="mono">78%</span></div><div class="bar"><i data-w="78"></i></div>
+   <div class="row"><span>الالتزام</span><span class="mono">96%</span></div><div class="bar"><i data-w="96"></i></div></div>
+  <div class="glass hud2"><span class="mono" style="font-size:11px;color:var(--mut)">PLAN STATUS</span><b class="mono">READY</b><span style="font-size:13px;color:var(--mut)">خطتك جاهزة للتقييم</span></div>
+  <div class="float" style="right:0;top:6%"></div><div class="float" style="left:30%;bottom:-2%;animation-delay:-2s;width:38px;height:38px"></div>
+ </div>
+</section>
+
+<section id="coach" class="intro">
+ <div class="portrait rv" id="portrait"><div class="in" id="portIn"><img src="img/p2.jpg" alt="كوتش راشد في الجيم"></div></div>
+ <div class="rv">
+  <span class="tag mono">01 / COACH</span>
+  <h2>اتعرّف على <em>كوتش راشد سعيد</em></h2>
+  <p class="sub">مدرب شخصي بيبني لك خطة على هدفك ومستواك ونمط حياتك. من أول تقييم لحد النتيجة، متابعة مباشرة وأرقام واضحة.</p>
+  <div class="facts">
+   <div class="glass"><b class="mono" data-count="3">0</b>أهداف رئيسية</div>
+   <div class="glass"><b class="mono">1:1</b>متابعة شخصية</div>
+   <div class="glass"><b class="mono">24/7</b>تواصل واتساب</div>
+  </div>
+ </div>
+</section>
+
+<section id="goal">
+ <span class="tag mono">02 / GOAL SELECTOR</span>
+ <h2>اختار <em>هدفك</em></h2>
+ <p class="sub">دوس على هدفك وشوف شكل الخطة المبدئية.</p>
+ <div class="goals" id="goals">
+  <button class="goal on mag" data-g="muscle">بناء عضلات · Muscle Gain</button>
+  <button class="goal mag" data-g="fat">حرق دهون · Fat Loss</button>
+  <button class="goal mag" data-g="strength">قوة · Strength</button>
+ </div>
+ <div class="glass" id="goalOut">
+  <div><h3 id="gT"></h3><p id="gD" style="color:var(--mut)"></p><ul id="gL"></ul>
+   <a class="btn mag" style="margin-top:22px" id="gW" href="#" target="_blank">ابدأ تقييم مستواك على واتساب</a></div>
+  <div><canvas id="gC" class="chart" style="height:240px"></canvas><p class="note">رسم توضيحي لشكل التقدم المتوقع، مش نتيجة مضمونة.</p></div>
+ </div>
+</section>
+
+<section id="dash">
+ <span class="tag mono">03 / DASHBOARD</span>
+ <h2>لوحة <em>الأتلت</em></h2>
+ <p class="sub">كده بتتابع تقدمك: تمارين الأسبوع، الأوزان، والالتزام.</p>
+ <div class="dash">
+  <div class="glass"><h3 style="margin-bottom:10px">حجم التمرين الأسبوعي</h3><canvas id="lineC" class="chart"></canvas>
+   <div class="bars">
+    <div class="row"><span>صدر</span><span class="mono">80%</span></div><div class="bar"><i data-w="80"></i></div>
+    <div class="row"><span>ضهر</span><span class="mono">65%</span></div><div class="bar"><i data-w="65"></i></div>
+    <div class="row"><span>رجل</span><span class="mono">90%</span></div><div class="bar"><i data-w="90"></i></div>
+   </div>
+   <p class="note">أرقام تجريبية لعرض الشكل فقط.</p></div>
+  <div class="kpis">
+   <div class="glass kpi"><span class="mono" style="font-size:11px;color:var(--mut)">WORKOUTS / WEEK</span><b class="mono" data-count="5">0</b></div>
+   <div class="glass kpi"><span class="mono" style="font-size:11px;color:var(--mut)">STREAK DAYS</span><b class="mono" data-count="21">0</b></div>
+   <div class="glass kpi"><span class="mono" style="font-size:11px;color:var(--mut)">CONSISTENCY %</span><b class="mono" data-count="94">0</b></div>
+  </div>
+ </div>
+</section>
+
+<section id="programs">
+ <span class="tag mono">04 / PROGRAMS</span>
+ <h2>برامج <em>التدريب</em></h2>
+ <p class="sub">الأسعار هتتحدد مع الكوتش حسب هدفك.</p>
+ <div class="cards">
+  <div class="glass card tilt"><span class="tag mono">MODULE 01</span><h3>بناء عضلات</h3><ul><li>خطة تمرين أسبوعية</li><li>نظام أوزان متدرج</li><li>متابعة وتعديل</li></ul><span class="ph">السعر: يتحدد على واتساب</span></div>
+  <div class="glass card tilt"><span class="tag mono">MODULE 02</span><h3>حرق دهون</h3><ul><li>تمرين مدمج مع كارديو</li><li>إرشادات أكل بسيطة</li><li>متابعة أسبوعية</li></ul><span class="ph">السعر: يتحدد على واتساب</span></div>
+  <div class="glass card tilt"><span class="tag mono">MODULE 03</span><h3>قوة وأداء</h3><ul><li>تركيز على الأوزان الثقيلة</li><li>تصحيح الفورم</li><li>خطة تحمل</li></ul><span class="ph">السعر: يتحدد على واتساب</span></div>
+ </div>
+</section>
+
+<section id="proof">
+ <span class="tag mono">05 / TRANSFORMATION</span>
+ <h2>قارن <em>النتيجة</em></h2>
+ <p class="sub">اسحب الشريط. ده شكل السلايدر، وهتتحط صور العملاء الحقيقية (قبل / بعد) بموافقتهم.</p>
+ <div class="cmp" id="cmp"><img src="img/p2.jpg" alt=""><img class="a" src="img/p2.jpg" alt=""><span class="l" style="right:14px">قبل (نموذج)</span><span class="l" style="left:14px">بعد (نموذج)</span><div class="h" id="cmpH"></div></div>
+</section>
+
+<section id="certs">
+ <span class="tag mono">06 / EXPERTISE</span>
+ <h2>خبرة <em>وشهادات</em></h2>
+ <p class="sub">الشهادات الفعلية هتتحط بعد تأكيدها من الكوتش.</p>
+ <div class="certs">
+  <div class="glass cert tilt"><div class="ic mono" style="font-size:20px;color:var(--cy);font-weight:700">PT</div><b>تدريب شخصي</b><br><small>تخصص أساسي</small></div>
+  <div class="glass cert tilt"><div class="ic mono" style="font-size:20px;color:var(--cy);font-weight:700">MASS</div><b>بناء العضلات</b><br><small>خبرة عملية</small></div>
+  <div class="glass cert tilt"><div class="ic mono" style="font-size:20px;color:var(--cy);font-weight:700">FAT</div><b>تخسيس وحرق دهون</b><br><small>خطط مخصصة</small></div>
+  <div class="glass cert tilt"><div class="ic mono" style="font-size:20px;color:var(--cy);font-weight:700">CERT</div><b>شهادة معتمدة</b><br><small>تتحط بعد التأكيد</small></div>
+ </div>
+</section>
+
+<section id="gym">
+ <span class="tag mono">07 / LOCATION</span>
+ <h2>تلاقينا في <em>Silver Gym</em></h2>
+ <div class="loc">
+  <div class="glass map"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><g stroke="rgba(80,170,255,.25)" fill="none"><path d="M0 220 Q100 190 200 210 T400 180"/><path d="M0 120 Q120 100 220 130 T400 90"/><path d="M80 0 L120 300"/><path d="M200 0 L180 300"/><path d="M300 0 L330 300"/><circle cx="200" cy="150" r="70"/><circle cx="200" cy="150" r="120"/></g></svg><div class="pin"></div></div>
+  <div class="glass"><h3 style="font-size:28px">Silver Gym</h3><p style="color:var(--mut);margin:8px 0 22px">الإسكندرية، مصر. تقدر تتأكد من العنوان والمواعيد مع الكوتش على واتساب.</p>
+   <a class="btn mag" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Silver+Gym+Alexandria">افتح على الخريطة</a></div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="glass cta">
+  <span class="tag mono">08 / CONNECT</span>
+  <h2>جاهز <em>تبدأ؟</em></h2>
+  <p class="sub" style="margin:0 auto 26px">ابعت له رسالة وهيرد عليك بخطة مناسبة لهدفك.</p>
+  <a class="btn mag" target="_blank" id="waMain" href="#">استشارة على واتساب</a>
+  <div class="soc">
+   <a class="btn ghost sm mag" target="_blank" href="https://www.instagram.com/rashedsaid0?knvt=ZWU5MjU1Z2l2ODRx">Instagram</a>
+   <a class="btn ghost sm mag" target="_blank" href="https://www.tiktok.com/@rashedsaid?_r=1&_t=ZS-9BpPArQJ9hH">TikTok</a>
+   <a class="btn ghost sm mag" target="_blank" href="https://www.facebook.com/share/1KncA6uycb/">Facebook</a>
+  </div>
+ </div>
+</section>
+</main>
+<footer class="mono">ATHLETE OS · RASHED SAID · PREVIEW (أرقام ومحتوى تجريبي)</footer>
+
+<script src="js/gsap.min.js"></script><script src="js/ScrollTrigger.min.js"></script>
+<script>
+const WA='https://wa.me/201207431172?text=';
+const msg=t=>WA+encodeURIComponent(t);
+document.getElementById('waMain').href=msg('السلام عليكم كابتن راشد، حابب أعرف تفاصيل برامج التدريب والاشتراك.');
+/* cursor light */
+addEventListener('pointermove',e=>{document.body.style.setProperty('--mx',e.clientX+'px');document.body.style.setProperty('--my',e.clientY+'px')});
+document.querySelectorAll('.glass').forEach(g=>g.addEventListener('pointermove',e=>{const r=g.getBoundingClientRect();g.style.setProperty('--gx',(e.clientX-r.left)+'px');g.style.setProperty('--gy',(e.clientY-r.top)+'px')}));
+/* particles */
+(()=>{const c=document.getElementById('fx'),x=c.getContext('2d');let W,H,P=[];
+function rs(){W=c.width=innerWidth;H=c.height=innerHeight;P=Array.from({length:Math.min(90,W/14|0)},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.3,vy:(Math.random()-.5)*.3,r:Math.random()*1.6+.4}))}
+rs();addEventListener('resize',rs);
+(function f(){x.clearRect(0,0,W,H);P.forEach((p,i)=>{p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;x.fillStyle='rgba(34,230,255,.7)';x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill();for(let j=i+1;j<P.length;j++){const q=P[j],d=Math.hypot(p.x-q.x,p.y-q.y);if(d<110){x.strokeStyle='rgba(47,107,255,'+(.25*(1-d/110))+')';x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}});requestAnimationFrame(f)})()})();
+/* magnetic */
+document.querySelectorAll('.mag').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();gsap.to(b,{x:(e.clientX-r.left-r.width/2)*.25,y:(e.clientY-r.top-r.height/2)*.35,duration:.3})});b.addEventListener('pointerleave',()=>gsap.to(b,{x:0,y:0,duration:.6,ease:'elastic.out(1,.4)'}))});
+/* tilt */
+document.querySelectorAll('.tilt').forEach(t=>{t.addEventListener('pointermove',e=>{const r=t.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;gsap.to(t,{rotateY:px*14,rotateX:-py*14,y:-6,duration:.3})});t.addEventListener('pointerleave',()=>gsap.to(t,{rotateY:0,rotateX:0,y:0,duration:.5}))});
+const pc=document.getElementById('portIn');pc.parentElement.addEventListener('pointermove',e=>{const r=pc.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;pc.style.transform=`rotateY(${px*22}deg) rotateX(${-py*22}deg)`});pc.parentElement.addEventListener('pointerleave',()=>pc.style.transform='');
+const st=document.getElementById('stage'),cc=document.getElementById('coachCard');st.addEventListener('pointermove',e=>{const r=st.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;gsap.to(cc,{rotateY:px*-12,rotateX:py*8,duration:.4})});
+/* gsap */
+gsap.registerPlugin(ScrollTrigger);
+gsap.from('.hero h1 span',{y:60,opacity:0,duration:1,stagger:.1});
+gsap.from('.hero p, .hero .btn',{y:30,opacity:0,duration:.8,delay:.4,stagger:.1});
+gsap.from('.coach',{scale:.9,opacity:0,duration:1.2,ease:'power3.out'});
+gsap.to('.coach',{yPercent:-6,scrollTrigger:{trigger:'.hero',scrub:true,start:'top top',end:'bottom top'}});
+document.querySelectorAll('.rv,.card,.cert,.kpi').forEach(el=>gsap.fromTo(el,{opacity:0,y:50},{opacity:1,y:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%'}}));
+document.querySelectorAll('.bar i').forEach(b=>gsap.to(b,{width:b.dataset.w+'%',duration:1.6,ease:'power3.out',scrollTrigger:{trigger:b,start:'top 95%'}}));
+document.querySelectorAll('[data-count]').forEach(n=>{const v=+n.dataset.count,o={v:0};ScrollTrigger.create({trigger:n,start:'top 92%',once:true,onEnter:()=>gsap.to(o,{v,duration:1.8,onUpdate:()=>n.textContent=Math.round(o.v)})})});
+gsap.utils.toArray('section h2').forEach(h=>gsap.from(h,{opacity:0,x:-40,duration:.9,scrollTrigger:{trigger:h,start:'top 90%'}}));
+/* goals */
+const G={muscle:{t:'بناء عضلات',d:'خطة تضخيم بتركز على الأوزان المتدرجة والراحة.',l:['تقسيم تمرين 4-5 أيام','زيادة تدريجية في الأوزان','متابعة الفورم'],pts:[10,18,30,44,60,78,96]},
+fat:{t:'حرق دهون',d:'تمرين مقاومة وكارديو مع إرشادات أكل بسيطة.',l:['تمرين مقاومة + كارديو','عجز سعرات معقول','متابعة أسبوعية'],pts:[92,80,70,58,46,36,28]},
+strength:{t:'قوة',d:'تركيز على الرفعات الأساسية وتحسين الأداء.',l:['سكوات وبنش وديدليفت','تحكم في الفورم','تدرج في الأحمال'],pts:[15,25,34,52,62,80,92]}};
+function draw(id,pts,fill){const c=document.getElementById(id),x=c.getContext('2d'),w=c.width=c.clientWidth*2,h=c.height=c.clientHeight*2;let k=0;(function a(){k=Math.min(1,k+.04);x.clearRect(0,0,w,h);x.strokeStyle='rgba(80,170,255,.15)';for(let i=0;i<5;i++){x.beginPath();x.moveTo(0,h*i/4);x.lineTo(w,h*i/4);x.stroke()}
+const n=pts.length,P=pts.map((v,i)=>[w-(i/(n-1))*w*.96-w*.02,h-(v/100)*h*.85-h*.07]);const m=Math.max(2,Math.floor(k*(n-1))+1);
+x.beginPath();P.slice(0,m).forEach((p,i)=>i?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1]));x.lineWidth=5;x.strokeStyle='#22e6ff';x.shadowColor='#22e6ff';x.shadowBlur=18;x.stroke();x.shadowBlur=0;
+if(fill){x.lineTo(P[m-1][0],h);x.lineTo(P[0][0],h);const g=x.createLinearGradient(0,0,0,h);g.addColorStop(0,'rgba(34,230,255,.3)');g.addColorStop(1,'rgba(34,230,255,0)');x.fillStyle=g;x.fill()}
+P.slice(0,m).forEach(p=>{x.fillStyle='#fff';x.beginPath();x.arc(p[0],p[1],6,0,7);x.fill()});if(k<1)requestAnimationFrame(a)})()}
+function setG(k){const g=G[k];gT.textContent=g.t;gD.textContent=g.d;gL.innerHTML=g.l.map(i=>'<li>'+i+'</li>').join('');gW.href=msg('السلام عليكم كابتن راشد، هدفي: '+g.t+'. حابب أعمل تقييم لمستواي.');draw('gC',g.pts,true);gsap.fromTo('#goalOut',{opacity:.4,y:12},{opacity:1,y:0,duration:.4})}
+document.querySelectorAll('.goal').forEach(b=>b.onclick=()=>{document.querySelectorAll('.goal').forEach(x=>x.classList.remove('on'));b.classList.add('on');setG(b.dataset.g)});
+setG('muscle');
+ScrollTrigger.create({trigger:'#dash',start:'top 75%',once:true,onEnter:()=>draw('lineC',[30,45,40,62,58,80,92],true)});
+/* slider */
+(()=>{const c=document.getElementById('cmp'),a=c.querySelector('.a'),h=document.getElementById('cmpH');let d=false;function mv(e){const r=c.getBoundingClientRect();let p=Math.min(1,Math.max(0,(e.clientX-r.left)/r.width));a.style.clipPath=`inset(0 ${100-p*100}% 0 0)`;a.style.clipPath=`inset(0 0 0 ${100-p*100}%)`;h.style.left=p*100+'%'}
+a.style.clipPath='inset(0 0 0 50%)';c.addEventListener('pointerdown',e=>{d=true;mv(e)});addEventListener('pointerup',()=>d=false);addEventListener('pointermove',e=>{if(d)mv(e)})})();
+if(location.hash==='#static'){document.querySelector('.hero').style.minHeight='900px';ScrollTrigger.getAll().forEach(t=>t.kill());gsap.globalTimeline.clear();gsap.set('.rv,.card,.cert,.kpi,section h2,.hero h1 span,.hero p,.hero .btn,.coach',{clearProps:'all',opacity:1,y:0,x:0,scale:1});document.querySelectorAll('.bar i').forEach(b=>b.style.width=b.dataset.w+'%');document.querySelectorAll('[data-count]').forEach(n=>n.textContent=n.dataset.count);draw('lineC',[30,45,40,62,58,80,92],true)}
+</script>
+</body></html>
